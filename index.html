@@ -7,14 +7,14 @@
 <link rel="icon" href="logomark.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Edwin Ferrer &amp; Asociados — Servicios Legales">
-<meta property="og:description" content="Abogado con más de 10 años de experiencia en derecho penal, familia, público y acciones constitucionales, con oficinas en Girardot, Ibagué y El Espinal y cobertura a nivel nacional.">
+<meta property="og:description" content="Abogado con más de 10 años de experiencia en derecho penal, familia, público y acciones constitucionales, con sede en Ibagué, oficina en Girardot y cobertura a nivel nacional.">
 <meta property="og:image" content="https://edwinferrerabogado.com/logoplate.png">
 <meta property="og:url" content="https://edwinferrerabogado.com/">
 <meta property="og:site_name" content="Edwin Ferrer &amp; Asociados — Servicios Legales">
 <meta property="og:locale" content="es_CO">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Edwin Ferrer &amp; Asociados — Servicios Legales">
-<meta name="twitter:description" content="Abogado con más de 10 años de experiencia en derecho penal, familia, público y acciones constitucionales, con oficinas en Girardot, Ibagué y El Espinal y cobertura a nivel nacional.">
+<meta name="twitter:description" content="Abogado con más de 10 años de experiencia en derecho penal, familia, público y acciones constitucionales, con sede en Ibagué, oficina en Girardot y cobertura a nivel nacional.">
 <meta name="twitter:image" content="https://edwinferrerabogado.com/logoplate.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -759,6 +759,11 @@
     .hero-portada{ background-position:72% center; padding:150px 24px 70px; align-items:flex-end; min-height:640px; }
     .hero-portada::before{ background:linear-gradient(180deg, rgba(9,28,18,.35) 0%, rgba(9,28,18,.85) 52%, rgba(9,28,18,.97) 100%); }
   }
+  .hero-portada .hero-video{ position:absolute; top:0; right:0; height:100%; width:62%; object-fit:cover; object-position:center; z-index:0; }
+  .hero-portada::before{ z-index:1; }
+  .hero-portada .hero-content{ z-index:2; }
+  @media (max-width:760px){ .hero-portada .hero-video{ width:100%; } }
+  @media (prefers-reduced-motion:reduce){ .hero-portada .hero-video{ display:none; } }
 </style>
 </head>
 <body>
@@ -819,6 +824,10 @@
 </header>
 
 <section class="hero hero-portada">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hero-balanza-poster.jpg" aria-hidden="true">
+    <source src="hero-balanza.webm" type="video/webm">
+    <source src="hero-balanza.mp4" type="video/mp4">
+  </video>
   <div class="hero-content">
     <div class="eyebrow">Firma de abogados · Cobertura Nacional</div>
     <h1>Edwin Ferrer <span class="h1-amp">&amp; Asociados</span></h1>
@@ -864,13 +873,12 @@
         <div class="eyebrow">Perfil profesional</div>
         <h2>Abogado con más de 14 años de experiencia en el sector público y privado</h2>
       </div>
-      <p><strong>Edwin Iván Ferrer Barreto</strong> es abogado egresado de la Universidad Cooperativa de Colombia, con oficinas en Girardot, Ibagué y El Espinal, y atención virtual a nivel nacional. Cuenta con más de 14 años de experiencia en litigio de derecho penal y familia, y más de 9 años asesorando al sector público.</p>
+      <p><strong>Edwin Iván Ferrer Barreto</strong> es abogado egresado de la Universidad Cooperativa de Colombia, con sede en Ibagué (Tolima), oficina en Girardot y atención virtual a nivel nacional. Cuenta con más de 14 años de experiencia en litigio de derecho penal y familia, y más de 9 años asesorando al sector público.</p>
       <p>Ha acompañado a entidades como la <strong>Gobernación del Tolima</strong>, las alcaldías municipales de <strong>El Espinal</strong> y <strong>Girardot</strong>, y la <strong>Personería Municipal de Girardot</strong>, en procesos catastrales, saneamiento y titulación de predios, formulación y seguimiento de políticas públicas, y atención de derechos de petición y acciones de tutela.</p>
       <p>Detrás de cada concepto y cada escrito hay un mismo compromiso: <strong>mantenerse siempre actualizado</strong>, para ofrecerle una defensa sólida, clara y confiable.</p>
       <div class="locales">
-        <span class="chip">Girardot</span>
         <span class="chip">Ibagué</span>
-        <span class="chip">El Espinal</span>
+        <span class="chip">Girardot</span>
       </div>
       <div class="stats-row" id="stats-row">
         <div class="stat"><span class="stat-num" data-target="14">0</span><span class="stat-label">Años de experiencia</span></div>
@@ -1055,7 +1063,7 @@
   <div class="eyebrow">Zona de cobertura</div>
   <h2>Cobertura nacional</h2>
   <div class="zonas">
-    <span>Girardot</span><span>Ibagué</span><span>El Espinal</span>
+    <span>Ibagué</span><span>Girardot</span>
   </div>
   <div class="depto">Oficinas en Cundinamarca y Tolima · Atención virtual en todo el país</div>
 </section>
@@ -1068,7 +1076,7 @@
       <div class="contact-row">
         <div><div class="label">Teléfono / WhatsApp</div><div class="value">+57 310 573 2441</div></div>
         <div><div class="label">Correo electrónico</div><div class="value">edwinferrer01@gmail.com</div></div>
-        <div><div class="label">Oficina</div><div class="value">El Espinal, Tolima</div></div>
+        <div><div class="label">Oficina</div><div class="value">Ibagué, Tolima</div></div>
         <div><div class="label">Horario de atención</div><div class="value">Lunes a viernes, 8:00 a.m. – 5:00 p.m.</div></div>
       </div>
     </div>
