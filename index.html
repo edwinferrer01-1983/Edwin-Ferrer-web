@@ -759,10 +759,10 @@
     .hero-portada{ background-position:72% center; padding:150px 24px 70px; align-items:flex-end; min-height:640px; }
     .hero-portada::before{ background:linear-gradient(180deg, rgba(9,28,18,.35) 0%, rgba(9,28,18,.85) 52%, rgba(9,28,18,.97) 100%); }
   }
-  .hero-portada .hero-video{ position:absolute; top:0; right:0; height:100%; width:62%; object-fit:cover; object-position:center; z-index:0; }
+  .hero-portada .hero-video{ position:absolute; top:0; right:0; height:100%; width:62%; object-fit:cover; object-position:center; z-index:0; -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 35%); mask-image:linear-gradient(90deg, transparent 0%, #000 35%); }
   .hero-portada::before{ z-index:1; }
   .hero-portada .hero-content{ z-index:2; }
-  @media (max-width:760px){ .hero-portada .hero-video{ width:100%; } }
+  @media (max-width:760px){ .hero-portada .hero-video{ width:100%; -webkit-mask-image:none; mask-image:none; } }
   @media (prefers-reduced-motion:reduce){ .hero-portada .hero-video{ display:none; } }
 </style>
 </head>
