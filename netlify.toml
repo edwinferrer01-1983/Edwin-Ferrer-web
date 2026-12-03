@@ -6,3 +6,69 @@
   to = "/columnas.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/seguridad-el-espinal-alcalde-concejo.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/parrillero-hombre-el-espinal-medida-motivada.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/el-espinal-frente-al-cambio-climatico.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/calor-el-nino-el-espinal.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plan-desarrollo-el-espinal-antes-de-opinar-preguntamos.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plan-desarrollo-el-dato-que-ya-tiene-el-estado.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coso-municipal-bienestar-animal-rigor-juridico.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/columna-fiestas-sin-toros.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/predios-rurales-falsa-tradicion-titulacion.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plantilla_columna.html"
+  to = "/columnas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/gestion-coso-municipal-el-espinal-avance-caso.html"
+  to = "/gestiones.html"
+  status = 301
+  force = true
