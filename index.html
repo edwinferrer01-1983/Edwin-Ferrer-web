@@ -471,6 +471,20 @@
     .item > .item-icon, .item > .code, .item > div:last-child{ grid-column:auto; grid-row:auto; }
   }
 
+
+  .item-wa{ display:inline-block; margin-top:12px; margin-right:18px; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--oro-suave); border-bottom:1px solid transparent; }
+  .item-wa:hover{ border-bottom-color:var(--oro-suave); }
+  .item-nuevo{ display:inline-block; vertical-align:middle; margin-left:10px; font-family:'Jost',sans-serif; font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; background:var(--oro); color:var(--verde-noche); padding:4px 10px; border-radius:20px; }
+  /* ---------- METODO (asi trabajamos) ---------- */
+  .metodo{ background:var(--pergamino); }
+  .metodo-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; border-top:1px solid var(--linea-oro); }
+  .metodo-grid .m{ padding:30px 22px 26px; border-bottom:1px solid var(--linea-oro); border-right:1px solid var(--linea-oro); }
+  .metodo-grid .m:last-child{ border-right:none; }
+  .metodo-grid .num{ font-family:'Cormorant Garamond', serif; font-size:2.2rem; color:var(--oro); line-height:1; }
+  .metodo-grid h3{ font-size:1.35rem; margin:12px 0 8px; color:var(--verde-noche); }
+  .metodo-grid p{ font-size:0.92rem; color:var(--tinta-suave); }
+  @media (max-width:860px){ .metodo-grid{ grid-template-columns:1fr 1fr; } .metodo-grid .m:nth-child(2){ border-right:none; } }
+  @media (max-width:520px){ .metodo-grid{ grid-template-columns:1fr; } .metodo-grid .m{ border-right:none; } }
   /* ---------- OPINION Y LOGROS ---------- */
   .grid-3{
     display:flex;
@@ -832,12 +846,12 @@
     <div class="eyebrow">Firma de abogados · Cobertura Nacional</div>
     <h1>Edwin Ferrer <span class="h1-amp">&amp; Asociados</span></h1>
     <div class="sub">Servicios Legales</div>
-    <p class="tag">Derecho penal, familia, público y acciones constitucionales. Su defensa, del lado correcto de la ley.</p>
+    <p class="tag">Derecho penal, familia, público, constitucional y empresarial. Su defensa, del lado correcto de la ley.</p>
     <div class="hero-cta">
       <a class="btn btn-solid" href="#contacto">Agendar una consulta</a>
       <a class="btn btn-outline" href="#areas">Ver áreas de práctica</a>
     </div>
-    <a class="hero-nuevo" href="herramientas.html">Nuevo · Herramientas jurídicas gratuitas: pena, tutela, laboral y cuota alimentaria →</a>
+    <a class="hero-nuevo" href="derecho-empresarial.html">Nuevo · Derecho empresarial: creación de empresas y asesoría a empresas →</a>
   </div>
 </section>
 
@@ -882,7 +896,7 @@
       </div>
       <div class="stats-row" id="stats-row">
         <div class="stat"><span class="stat-num" data-target="14">0</span><span class="stat-label">Años de experiencia</span></div>
-        <div class="stat"><span class="stat-num" data-target="6">0</span><span class="stat-label">Áreas de práctica</span></div>
+        <div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Áreas de práctica</span></div>
         <div class="stat"><span class="stat-num" data-target="9">0</span><span class="stat-label">Columnas publicadas</span></div>
       </div>
     </div>
@@ -912,39 +926,60 @@
     <div class="section-head">
       <div class="eyebrow">Áreas de práctica</div>
       <h2>Memorial de servicios</h2>
-      <p>Seis frentes de trabajo, cada uno con su propio procedimiento y sus propios términos.</p>
+      <p>Siete frentes de trabajo, cada uno con su propio procedimiento y sus propios términos.</p>
     </div>
     <div class="memorial">
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="30"/><line x1="8" y1="10" x2="32" y2="10"/><path d="M8 10 L4 20 a6 6 0 0 0 12 0 Z"/><path d="M32 10 L28 20 a6 6 0 0 0 12 0 Z"/><line x1="12" y1="34" x2="28" y2="34"/><line x1="20" y1="30" x2="20" y2="34"/></svg></div>
         <div class="code">Ram. Penal</div>
-        <div><h3>Derecho Penal</h3><p>Defensa técnica en todas las etapas del proceso penal, desde la indagación hasta el juicio, y representación de víctimas.</p></div>
+        <div><h3>Derecho Penal</h3><p>Defensa técnica en todas las etapas del proceso penal, desde la indagación hasta el juicio, y representación de víctimas.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20derecho%20penal." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><path d="M6 20 L20 8 L34 20"/><path d="M10 18 V32 H30 V18"/><path d="M20 24 c-2-3-7-2-7 2 c0 3 4 5 7 8 c3-3 7-5 7-8 c0-4-5-5-7-2Z"/></svg></div>
         <div class="code">Ram. Familia</div>
-        <div><h3>Derecho de Familia</h3><p>Procesos administrativos y judiciales de custodia y cuidado personal, régimen de visitas y fijación de cuota alimentaria; sucesiones y régimen de apoyos para el ejercicio de la capacidad legal.</p></div>
+        <div><h3>Derecho de Familia</h3><p>Procesos administrativos y judiciales de custodia y cuidado personal, régimen de visitas y fijación de cuota alimentaria; sucesiones y régimen de apoyos para el ejercicio de la capacidad legal.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20derecho%20de%20familia." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><line x1="6" y1="34" x2="34" y2="34"/><line x1="8" y1="30" x2="32" y2="30"/><line x1="12" y1="12" x2="12" y2="28"/><line x1="20" y1="12" x2="20" y2="28"/><line x1="28" y1="12" x2="28" y2="28"/><path d="M6 12 L20 4 L34 12 Z"/></svg></div>
         <div class="code">Ram. Público</div>
-        <div><h3>Derecho Público</h3><p>Representación y conceptos ante entidades del orden municipal, departamental y nacional.</p></div>
+        <div><h3>Derecho Público</h3><p>Representación y conceptos ante entidades del orden municipal, departamental y nacional.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20derecho%20p%C3%BAblico." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><path d="M20 4 L34 9 V20 c0 10-7 15-14 16 c-7-1-14-6-14-16 V9 Z"/><path d="M13 20 l5 5 l9-11"/></svg></div>
         <div class="code">Ram. Constitucional</div>
-        <div><h3>Acciones Constitucionales</h3><p>Acciones de tutela, populares y de cumplimiento para la protección de derechos fundamentales y colectivos.</p></div>
+        <div><h3>Acciones Constitucionales</h3><p>Acciones de tutela, populares y de cumplimiento para la protección de derechos fundamentales y colectivos.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20acciones%20constitucionales." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><path d="M6 30 L14 10 L22 26 L28 14 L34 30 Z"/><line x1="4" y1="34" x2="36" y2="34"/></svg></div>
         <div class="code">Ram. Predial</div>
-        <div><h3>Saneamiento y Titulación de Predios</h3><p>Regularización, saneamiento y titulación de bienes inmuebles urbanos y rurales.</p></div>
+        <div><h3>Saneamiento y Titulación de Predios</h3><p>Regularización, saneamiento y titulación de bienes inmuebles urbanos y rurales.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20saneamiento%20y%20titulaci%C3%B3n%20de%20predios." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
       <div class="item">
         <div class="item-icon"><svg viewBox="0 0 40 40"><rect x="8" y="6" width="18" height="28" rx="1"/><line x1="12" y1="13" x2="22" y2="13"/><line x1="12" y1="19" x2="22" y2="19"/><circle cx="29" cy="27" r="5"/><line x1="29" y1="20" x2="29" y2="22"/><line x1="29" y1="32" x2="29" y2="34"/><line x1="22" y1="27" x2="24" y2="27"/><line x1="34" y1="27" x2="36" y2="27"/></svg></div>
         <div class="code">Ram. Políticas Públicas</div>
-        <div><h3>Formulación de Políticas Públicas</h3><p>Formulación, implementación y seguimiento de políticas públicas para entidades territoriales.</p></div>
+        <div><h3>Formulación de Políticas Públicas</h3><p>Formulación, implementación y seguimiento de políticas públicas para entidades territoriales.</p><a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20pol%C3%ADticas%20p%C3%BAblicas." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
       </div>
+      <div class="item">
+        <div class="item-icon"><svg viewBox="0 0 40 40"><rect x="7" y="12" width="26" height="20" rx="1"/><path d="M15 12 V8 H25 V12"/><line x1="7" y1="20" x2="33" y2="20"/><line x1="20" y1="18" x2="20" y2="22"/></svg></div>
+        <div class="code">Ram. Empresarial</div>
+        <div><h3>Derecho Empresarial <span class="item-nuevo">Nuevo</span></h3><p>Creación de empresas (asesoría previa, estatutos, acuerdo entre socios y registro) y asesoría a empresas constituidas: contratos, actos societarios y cumplimiento.</p><a class="item-wa" href="derecho-empresarial.html">Ver servicios →</a> <a class="item-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20derecho%20empresarial." target="_blank" rel="noopener">Consultar por WhatsApp →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section metodo" id="metodo">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Nuestro método</div>
+      <h2>Así trabajamos su caso</h2>
+      <p>Un servicio que se nota en el día a día de su proceso, no solo en las audiencias.</p>
+    </div>
+    <div class="metodo-grid">
+      <div class="m"><div class="num">01</div><h3>Vigilancia diaria</h3><p>Revisamos su proceso dos veces al día en los portales de la Rama Judicial, para que ninguna actuación nos tome por sorpresa.</p></div>
+      <div class="m"><div class="num">02</div><h3>Expediente digital</h3><p>Su caso completo, organizado y respaldado: cada documento, cada actuación y cada comunicación en un solo lugar.</p></div>
+      <div class="m"><div class="num">03</div><h3>Verificación normativa</h3><p>Cada norma y cada sentencia que citamos se verifica en fuente oficial: vigente, real y aplicable a su caso.</p></div>
+      <div class="m"><div class="num">04</div><h3>Control de términos</h3><p>Llevamos los plazos de su proceso con alertas, para actuar a tiempo y no perder oportunidades.</p></div>
     </div>
   </div>
 </section>

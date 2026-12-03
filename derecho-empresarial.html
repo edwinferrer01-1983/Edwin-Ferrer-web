@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Derecho empresarial — Edwin Ferrer &amp; Asociados</title>
+<link rel="icon" href="logomark.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Derecho empresarial — Edwin Ferrer &amp; Asociados">
+<meta property="og:description" content="Creación de empresas y asesoría a empresas constituidas: estatutos, acuerdos entre socios, contratos, actos societarios y cumplimiento. Atención virtual en todo el país.">
+<meta name="description" content="Creación de empresas y asesoría a empresas constituidas. Edwin Ferrer &amp; Asociados, cobertura nacional.">
+<meta property="og:image" content="https://edwinferrerabogado.com/og/derecho-empresarial.jpg">
+<meta property="og:url" content="https://edwinferrerabogado.com/derecho-empresarial.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://edwinferrerabogado.com/og/derecho-empresarial.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde-noche:#123321;
+    --verde-botella:#123321;
+    --pergamino:#F3EEE1;
+    --pergamino-alt:#EAE2CE;
+    --oro:#B99A5B;
+    --oro-suave:#D8C08A;
+    --tinta:#1B1B14;
+    --tinta-suave:#4A4A3E;
+    --linea-oro: rgba(185,154,91,0.35);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--pergamino); color:var(--tinta);
+    font-family:'Jost', sans-serif; font-weight:300; line-height:1.65;
+  }
+  a{color:inherit; text-decoration:none;}
+  h1,h2,h3{ font-family:'Cormorant Garamond', serif; font-weight:500; }
+  .eyebrow{ font-size:0.72rem; letter-spacing:0.24em; text-transform:uppercase; color:var(--oro); font-weight:500; }
+
+  header.nav{
+    background:#001107; color:var(--pergamino);
+    padding:18px 32px; border-bottom:1px solid var(--linea-oro);
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+  header.nav .marca{ display:flex; align-items:center; gap:10px; font-family:'Cormorant Garamond', serif; font-size:1.1rem; }
+  header.nav .marca img{ height:26px; }
+  header.nav a.volver{ font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--oro-suave); }
+
+  .hero-h{
+    background:var(--verde-noche); color:var(--pergamino);
+    padding:60px 32px 50px; text-align:center;
+  }
+  .hero-h .eyebrow{ color:var(--oro-suave); margin-bottom:16px; }
+  .hero-h h1{ font-size:clamp(1.9rem, 4vw, 2.7rem); max-width:760px; margin:0 auto 18px; }
+  .hero-h p{ max-width:640px; margin:0 auto; color:rgba(243,238,225,0.78); font-size:1rem; }
+
+  .wrap{ max-width:820px; margin:0 auto; padding:70px 24px 90px; }
+
+  .aviso{
+    background:var(--pergamino-alt);
+    border-left:3px solid var(--oro);
+    padding:22px 24px;
+    margin-bottom:46px;
+    font-size:0.92rem;
+    color:var(--tinta-suave);
+  }
+  .aviso strong{ color:var(--tinta); }
+
+  .fuente{
+    font-size:0.78rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--oro);
+    margin-bottom:8px;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:46px;
+    font-size:0.95rem;
+  }
+  table caption{
+    text-align:left;
+    font-family:'Cormorant Garamond', serif;
+    font-size:1.3rem;
+    margin-bottom:16px;
+    color:var(--verde-botella);
+  }
+  th, td{
+    padding:14px 16px;
+    text-align:left;
+    border-bottom:1px solid rgba(27,27,20,0.12);
+  }
+  th{
+    font-size:0.7rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--tinta-suave);
+    border-bottom:1px solid var(--oro);
+  }
+  td.valor{ color:var(--verde-botella); font-weight:500; white-space:nowrap; }
+  tr:last-child td{ border-bottom:none; }
+
+  .nota-final{
+    margin-top:20px;
+    font-size:0.85rem;
+    color:var(--tinta-suave);
+    font-style:italic;
+  }
+
+  .cta-box{
+    margin-top:56px;
+    text-align:center;
+    padding:40px 30px;
+    background:var(--verde-botella);
+    color:var(--pergamino);
+  }
+  .cta-box h3{ font-size:1.5rem; margin-bottom:12px; }
+  .cta-box p{ color:rgba(243,238,225,0.78); margin-bottom:22px; }
+  .btn{
+    display:inline-block; padding:13px 28px; font-size:0.75rem; letter-spacing:0.16em;
+    text-transform:uppercase; border:1px solid var(--oro); background:var(--oro); color:var(--verde-noche);
+  }
+
+  footer{
+    background:var(--verde-noche); color:rgba(243,238,225,0.55);
+    padding:36px 32px; text-align:center; font-size:0.75rem;
+  }
+
+  @media (max-width:640px){
+    table{ font-size:0.85rem; }
+    th, td{ padding:10px 10px; }
+  }
+
+  .bloque{ display:grid; grid-template-columns: 1fr 1fr; gap:44px; align-items:center; margin-bottom:70px; }
+  .bloque.inv .bl-img{ order:2; }
+  .bl-img img{ width:100%; display:block; box-shadow:0 18px 40px rgba(18,51,33,0.18); }
+  .bl-txt .eyebrow{ margin-bottom:10px; }
+  .bl-txt h2{ font-size:2.1rem; line-height:1.1; color:var(--verde-botella); }
+  .bl-txt h2 em{ color:var(--oro); font-style:italic; display:block; }
+  .bl-txt ol{ list-style:none; margin:24px 0 28px; border-top:1px solid var(--linea-oro); }
+  .bl-txt li{ display:grid; grid-template-columns:42px 1fr; gap:10px; padding:14px 0; border-bottom:1px solid var(--linea-oro); }
+  .bl-txt li .n{ font-family:'Cormorant Garamond', serif; font-size:1.6rem; color:var(--oro); line-height:1; }
+  .bl-txt li strong{ display:block; font-weight:500; color:var(--tinta); }
+  .bl-txt li span{ font-size:0.9rem; color:var(--tinta-suave); }
+  .btn-wa{ display:inline-block; padding:13px 26px; font-size:0.75rem; letter-spacing:0.16em; text-transform:uppercase; background:var(--verde-botella); color:var(--pergamino); border:1px solid var(--verde-botella); }
+  .wrap.ancho{ max-width:1080px; }
+  @media (max-width:760px){ .bloque{ grid-template-columns:1fr; gap:26px; } .bloque.inv .bl-img{ order:0; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="marca"><img src="logomark.png" alt="">Edwin Ferrer &amp; Asociados</div>
+  <a class="volver" href="index.html#areas">← Volver al sitio</a>
+</header>
+
+<section class="hero-h">
+  <div class="eyebrow">Nueva área · Cobertura nacional</div>
+  <h1>Derecho empresarial</h1>
+  <p>Acompañamos a su empresa desde el día en que nace y durante toda su vida: constitución, contratos, decisiones societarias y cumplimiento. Atención virtual en todo el país.</p>
+</section>
+
+<div class="wrap ancho">
+
+  <div class="bloque">
+    <div class="bl-img"><img src="empresarial-crear-empresa.jpg" alt="¿Va a crear empresa? Hagámoslo bien. Servicios de creación de empresas de Edwin Ferrer &amp; Asociados."></div>
+    <div class="bl-txt">
+      <div class="eyebrow">Para quien va a emprender</div>
+      <h2>¿Va a crear empresa?<em>Hagámoslo bien.</em></h2>
+      <ol>
+        <li><div class="n">01</div><div><strong>Asesoría previa</strong><span>Qué tipo de sociedad le conviene: SAS u otra, según su proyecto, sus socios y su riesgo.</span></div></li>
+        <li><div class="n">02</div><div><strong>Estatutos a la medida</strong><span>Objeto, capital, administración y reglas de decisión pensadas para su negocio, no copiadas de un formato.</span></div></li>
+        <li><div class="n">03</div><div><strong>Acuerdo entre socios</strong><span>Reglas claras desde el inicio: aportes, salida de socios, reparto de utilidades y solución de conflictos.</span></div></li>
+        <li><div class="n">04</div><div><strong>Registro y arranque</strong><span>Inscripción ante la Cámara de Comercio, RUT ante la DIAN y libros de la sociedad.</span></div></li>
+      </ol>
+      <a class="btn-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20crear%20mi%20empresa." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="bloque inv">
+    <div class="bl-img"><img src="empresarial-empresas-existentes.jpg" alt="Su empresa ya existe. Protejámosla. Servicios para empresas constituidas de Edwin Ferrer &amp; Asociados."></div>
+    <div class="bl-txt">
+      <div class="eyebrow">Para empresas constituidas</div>
+      <h2>Su empresa ya existe.<em>Protejámosla.</em></h2>
+      <ol>
+        <li><div class="n">01</div><div><strong>Contratos empresariales</strong><span>Elaboración y revisión de contratos con clientes, proveedores, aliados y empleados antes de firmar.</span></div></li>
+        <li><div class="n">02</div><div><strong>Actos societarios</strong><span>Actas de asamblea y junta, reformas estatutarias, aumentos de capital y cesión de acciones.</span></div></li>
+        <li><div class="n">03</div><div><strong>Cumplimiento</strong><span>Renovación de la matrícula mercantil, libros y obligaciones societarias al día.</span></div></li>
+        <li><div class="n">04</div><div><strong>Asesoría permanente</strong><span>Un abogado de cabecera para las decisiones de su negocio, con respuesta oportuna.</span></div></li>
+      </ol>
+      <a class="btn-wa" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20informaci%C3%B3n%20sobre%20asesor%C3%ADa%20para%20mi%20empresa." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="cta-box">
+    <h3>Consulta inicial a convenir</h3>
+    <p>Cuéntenos en qué etapa está su empresa y le proponemos una ruta clara, con el valor definido antes de empezar.</p>
+    <a class="btn" href="https://wa.me/573105732441?text=Hola%20Dr.%20Edwin%2C%20quiero%20una%20consulta%20de%20derecho%20empresarial." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+
+</div>
+
+<footer>© <span id="year"></span> Edwin Iván Ferrer Barreto · Abogado · Cobertura Nacional  <div class="fine social-links" style="margin-top:10px;">Síguenos: <a href="https://www.facebook.com/profile.php?id=61597106757653" target="_blank" rel="noopener" style="color:var(--oro-suave,#D8C08A); text-decoration:none;">Facebook</a> · <a href="https://x.com/EdwinFerrerLaw" target="_blank" rel="noopener" style="color:var(--oro-suave,#D8C08A); text-decoration:none;">X</a></div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
