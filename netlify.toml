@@ -72,3 +72,21 @@
   to = "/gestiones.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/caso-exito-policias-tutela-cirugia-excusa-medica.html"
+  to = "/gestiones.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/caso-exito-regulacion-visitas-bogota.html"
+  to = "/gestiones.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/caso-exito-cuidador-permanente-tutela-salud.html"
+  to = "/gestiones.html"
+  status = 301
+  force = true
