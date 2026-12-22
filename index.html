@@ -757,7 +757,7 @@
     min-height:min(100vh, 860px);
     display:flex; align-items:center;
     padding:170px max(7vw,24px) 90px;
-    background:#0b2416 url('portada-balanza-marmol.jpg') right center / cover no-repeat;
+    background:#0b2416;
   }
   .hero-portada::before{
     background:linear-gradient(90deg, rgba(9,28,18,.95) 0%, rgba(9,28,18,.78) 36%, rgba(9,28,18,0) 66%);
@@ -770,14 +770,15 @@
   .hero-nuevo{ display:inline-block; margin-top:30px; font-size:0.85rem; color:var(--oro-suave); border-left:2px solid var(--oro); padding-left:12px; max-width:440px; }
   .hero-nuevo:hover{ color:var(--pergamino); }
   @media (max-width:760px){
-    .hero-portada{ background-position:72% center; padding:150px 24px 70px; align-items:flex-end; min-height:640px; }
+    .hero-portada{ padding:150px 24px 70px; align-items:flex-end; min-height:640px; }
     .hero-portada::before{ background:linear-gradient(180deg, rgba(9,28,18,.35) 0%, rgba(9,28,18,.85) 52%, rgba(9,28,18,.97) 100%); }
   }
   .hero-portada .hero-video{ position:absolute; top:0; right:0; height:100%; width:62%; object-fit:cover; object-position:center; z-index:0; -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 35%); mask-image:linear-gradient(90deg, transparent 0%, #000 35%); }
   .hero-portada::before{ z-index:1; }
   .hero-portada .hero-content{ z-index:2; }
   @media (max-width:760px){ .hero-portada .hero-video{ width:100%; -webkit-mask-image:none; mask-image:none; } }
-  @media (prefers-reduced-motion:reduce){ .hero-portada .hero-video{ display:none; } }
+  @media (min-width:761px){ .hero-portada .hero-video{ top:96px; height:calc(100% - 96px); } }
+  @media (prefers-reduced-motion:reduce){ .hero-portada video.hero-video{ display:none; } }
 </style>
 </head>
 <body>
@@ -836,9 +837,10 @@
 </header>
 
 <section class="hero hero-portada">
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hero-balanza-poster.jpg" aria-hidden="true">
-    <source src="hero-balanza.webm" type="video/webm">
-    <source src="hero-balanza.mp4" type="video/mp4">
+  <img class="hero-video" src="hero-balanza-bronce.jpg" alt="" aria-hidden="true">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hero-balanza-bronce.jpg" aria-hidden="true">
+    <source src="hero-balanza-bronce.webm" type="video/webm">
+    <source src="hero-balanza-bronce.mp4" type="video/mp4">
   </video>
   <div class="hero-content">
     <div class="eyebrow">Firma de abogados · Cobertura Nacional</div>
