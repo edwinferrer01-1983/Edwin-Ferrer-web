@@ -90,3 +90,15 @@
   to = "/gestiones.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/honorarios.html"
+  to = "/herramientas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/honorarios"
+  to = "/herramientas.html"
+  status = 301
+  force = true
