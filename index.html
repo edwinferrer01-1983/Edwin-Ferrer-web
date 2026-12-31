@@ -622,7 +622,7 @@
     overflow:hidden;
     transition:border-color .2s;
   }
-  .comunicado-card img{ width:100%; display:block; }
+  .comunicado-card img, .comunicado-card video{ width:100%; height:auto; display:block; }
   .comunicado-card .comunicado-text{ padding:22px 24px; }
   .comunicado-card .fecha{
     font-size:0.68rem;
@@ -862,7 +862,14 @@
       <h2>Con nuestra comunidad</h2>
       <p>Mensajes de solidaridad y acompañamiento ante hechos que afectan a nuestra región, al país o al mundo.</p>
     </div>
-    <div class="comunicado-grid single">
+    <div class="comunicado-grid two">
+      <div class="comunicado-card">
+        <video controls playsinline preload="none" poster="feliz-2027-poster.jpg" width="720" height="1280" aria-label="Video de Año Nuevo: un abogado cierra la puerta 2026, recorre un pasillo con la balanza del despacho y abre la puerta 2027"><source src="feliz-2027.mp4" type="video/mp4"></video>
+        <div class="comunicado-text">
+          <div class="fecha">Feliz 2027</div>
+          <p>Hay puertas que se cierran con gratitud. Y otras que se abren con propósito. Gracias por acompañarnos en 2026. Que el nuevo año llegue a su hogar con salud, trabajo y paz. Video creado con inteligencia artificial.</p>
+        </div>
+      </div>
       <div class="comunicado-card">
         <img src="injuria-calumnia-diferencias.png" alt="Injuria y calumnia: diferencias, formas y penas. Injuria es atribuirle a alguien algo que lo deshonra; calumnia es atribuirle falsamente un delito">
         <div class="comunicado-text">
