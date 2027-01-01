@@ -102,3 +102,9 @@
   to = "/herramientas.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/derecho-empresarial.html"
+  to = "/#servicios"
+  status = 301
+  force = true

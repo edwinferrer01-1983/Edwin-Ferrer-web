@@ -1,0 +1,67 @@
+/* Imagen 2027: páginas interiores. Va después de los estilos de cada página. */
+:root{--verde-noche:#060F0B;--verde-botella:#0B1A14;--verde-botella-2:#0B1A14;--verde:#0B1A14;--noche:#060F0B;--pergamino:#F3EFE6;--pergamino-alt:#E9E4D8;--oro:#8A6A30;--oro-suave:#D9B878;--tinta:#14201A;--tinta-suave:#39443D;--linea-oro:rgba(217,184,120,.28);--green:#0B1A14;--gold:#8A6A30;--gold2:#D9B878;--lado:max(clamp(22px,6.1vw,88px),calc((100vw - 1320px)/2))}
+html{scroll-padding-top:84px}
+html body{font-weight:400;padding-top:68px;animation:none}
+html body a:focus-visible,html body button:focus-visible,html body input:focus-visible,html body textarea:focus-visible,html body select:focus-visible{outline:2px solid #8A6A30;outline-offset:3px}
+
+/* Barra */
+html body header.nav{position:fixed;top:0;left:0;right:0;z-index:60;min-height:68px;box-sizing:border-box;margin:0;padding:8px var(--lado);display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:20px;background:rgba(6,15,11,.97);-webkit-backdrop-filter:none;backdrop-filter:none;border:0;box-shadow:0 1px 0 #24332B;color:#F3EFE6}
+html body header.nav .n27-marca{font:500 25px/1.1 'Cormorant Garamond',Garamond,serif;letter-spacing:0;color:#F3EFE6;white-space:nowrap;display:inline-block;padding:10px 0}
+html body header.nav .n27-nav{display:flex;align-items:center;gap:34px;margin:0}
+html body header.nav .n27-nav a{font:400 16px/1.2 Jost,sans-serif;letter-spacing:0;text-transform:none;color:#F3EFE6;opacity:1;padding:12px 0;border:0;white-space:nowrap}
+html body header.nav .n27-nav a:hover{text-decoration:underline;text-underline-offset:6px;color:#F3EFE6}
+html body header.nav .n27-nav a.n27-cta{border:1px solid #D9B878;padding:9px 20px}
+html body header.nav .n27-nav a.n27-cta:hover{background:#D9B878;color:#060F0B;text-decoration:none}
+.n27-cta .corto{display:none}
+@media(max-width:940px){html body header.nav .n27-nav a:not(.n27-cta){display:none}}
+@media(max-width:520px){html body header.nav .n27-marca{font-size:20px}html body header.nav .n27-nav a.n27-cta{padding:8px 14px;font-size:15px}.n27-cta .largo{display:none}.n27-cta .corto{display:inline}}
+
+html body header.nav a,html body footer.f27 a{text-decoration:none}
+html body .grid-3>a{flex:1 1 300px;max-width:none}
+/* Encabezado de página */
+html body .art-hero,html body .archive-hero,html body .hero-h,html body section.hero{background:#060F0B;color:#F3EFE6;text-align:left;padding:clamp(64px,8vw,116px) var(--lado) clamp(44px,5.5vw,76px);min-height:0}
+html body .art-hero::before,html body .archive-hero::before,html body section.hero::before,html body section.hero::after{display:none}
+html body .art-hero-inner,html body .archive-hero-inner,html body .hero-content{max-width:none;margin:0;padding:0;text-align:left}
+html body .art-hero h1,html body .archive-hero h1,html body .hero-h h1,html body section.hero h1{font:400 clamp(36px,4.3vw,62px)/1.05 'Cormorant Garamond',Garamond,serif;letter-spacing:0;max-width:960px;margin:0 0 22px;text-wrap:balance}
+html body .archive-hero p,html body .hero-h p,html body section.hero p{font-size:19px;line-height:1.55;color:#CFCABB;max-width:640px;margin:0}
+html body .eyebrow{font:400 16px/1.4 Jost,sans-serif;letter-spacing:0;text-transform:none;color:var(--oro)}
+html body .art-hero .eyebrow,html body .archive-hero .eyebrow,html body .hero-h .eyebrow,html body section.hero .eyebrow{color:#D9B878;margin:0 0 18px}
+html body .art-meta{font-size:16px;letter-spacing:0;color:#CFCABB;border-top:1px solid #2C3D33;padding-top:18px;max-width:960px}
+html body .art-meta strong{color:#D9B878;font-weight:400}
+
+/* Texto */
+html body h1,html body h2,html body h3{letter-spacing:0}
+html body .art-body h2{font-size:32px;font-weight:500;line-height:1.15;margin:52px 0 16px}
+html body .art-body p,html body .art-body li{font-size:19px;line-height:1.65;color:#2B3630}
+html body .art-body .lead{font-size:25px;line-height:1.4;font-style:normal;color:#14201A;border-left:1px solid #8A6A30;padding-left:24px}
+html body .ficha{background:#E9E4D8;border:0;border-top:1px solid #8A6A30;padding:26px 28px}
+html body .ficha p{font-size:17px}
+html body .art-body .compartir a{text-decoration:none}
+html body .art-body a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8A6A30}
+html body .op-card .fecha,html body .tool .area,html body .tool .ir,html body .fecha,html body .area{font-size:15px;letter-spacing:0;text-transform:none;font-weight:400;color:#7A5C26}
+html body .op-card,html body .tool{background:transparent;border:0;border-top:1px solid #B9B2A2;border-radius:0;box-shadow:none;padding:28px 0 8px;transform:none}
+html body .op-card:hover,html body .tool:hover{box-shadow:none;transform:none;border-color:#8A6A30}
+html body .op-card h3,html body .tool h3{font-size:29px;font-weight:500;line-height:1.12;color:#14201A}
+html body .op-card p,html body .tool p{font-size:17px;color:#39443D}
+html body .grid-3{justify-content:flex-start;gap:20px 44px}
+html body .grupo h2{font-size:36px;font-weight:400;color:#14201A}
+html body .aviso{background:#E9E4D8;border-left:1px solid #8A6A30;font-size:17px}
+
+/* Botones */
+html body .btn,html body .btn-solid,html body a.cta,html body .btn-coment{background:#D9B878;border:1px solid #D9B878;border-radius:0;color:#060F0B;font:400 17px/1.2 Jost,sans-serif;letter-spacing:0;text-transform:none;padding:15px 28px}
+html body .btn:hover,html body .btn-solid:hover,html body a.cta:hover,html body .btn-coment:hover{background:#E8CC94;border-color:#E8CC94;color:#060F0B}
+html body .compartir a,html body .compartir button{font-size:15px;letter-spacing:0;text-transform:none}
+
+/* Calculadoras */
+html body main h1{font-weight:500}
+html body .card,html body .rec,html body .warn{border-radius:0}
+html body .rec{background:#060F0B}
+html body main input,html body main select,html body main button{border-radius:0}
+
+/* Pie */
+html body footer.f27{background:#060F0B;color:#CFCABB;text-align:left;margin:0;padding:56px var(--lado);display:flex;flex-wrap:wrap;gap:22px 64px;justify-content:space-between;align-items:baseline;font:400 17px/1.5 Jost,sans-serif;letter-spacing:0;border:0}
+html body footer.f27 a{color:inherit;padding:12px 0;display:inline-block;border:0}
+html body footer.f27 a:hover{text-decoration:underline;text-underline-offset:6px}
+html body footer.f27 .d{font:400 27px/1.1 'Cormorant Garamond',Garamond,serif;color:#F3EFE6}
+html body footer.f27 .l{display:flex;flex-wrap:wrap;gap:0 32px}
+@media print{html body header.nav,html body footer.f27{display:none}html body{padding-top:0}}
